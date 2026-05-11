@@ -1,0 +1,26 @@
+manifestVersion: 1
+id: shop-shop
+name: Transcribe App
+tagline: Transcribe audio files using ASR models (Canary, Parakeet and Whisper)
+icon: https://i.imgur.com/CyveagR.png
+category: Development
+version: "1.0"
+port: 5000
+description: >-
+  Transcribe App is a self-hosted web application for automatic speech recognition.
+  Upload your WAV audio files and transcribe them using three powerful models:
+  Canary (NVIDIA), Parakeet (NVIDIA) and Whisper (OpenAI).
+  Supports multiple languages, beam search, timestamps, confidence scores and more.
+
+developer: Daniel Dedek
+repo: https://github.com/danieldedek/transcribe_app
+gallery:
+  - https://i.imgur.com/VpL6EhA.png
+  - https://i.imgur.com/UscP5VC.png
+  - https://i.imgur.com/NncmuxW.png
+releaseNotes: >-
+  Initial release.
+dependencies: []
+path: ""
+defaultUsername: ""
+defaultPassword: ""
